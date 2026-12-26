@@ -1,0 +1,13 @@
+# Research and review
+
+26 December 2026, approximately 19:08–19:20 UTC. The [catalogue entry](https://openrsi.foundation/openrsi-physics/commons/p/PC-006895/) specifies expert evaluation. Read the participation instructions and checked prior submissions. The literature search found [Huang and Xia](https://arxiv.org/abs/2612.27205) already answering the exact critical question. The thermal version was selected because the thermal field and the loop ensemble contain the same temperature information by J, while recovery of every individual loop needs a separate argument. The preprint of HX is credited for the original reconstruction, observing with independent Gaussian noise, component exchange and the planted crossing method.
+
+## Reproduction
+
+* Check the field normalization and crossing calibration in [J, ratio §§3–4 and field §§1–3](https://github.com/JD-AI-Research-Labs/physics-commons-pc6884/tree/e5f5e2d7c426205375179d73d477781eaf1c9666). Compare observations.md with HX Lemmas 3.6 and 3.11. The projection estimates concern normalized densities and numerators on a common white-noise space.
+* For disagreement.md compare [DHX](https://arxiv.org/pdf/2310.12141) §§2, 4.1–4.2, 5.2–5.3 and Appendix A, especially the zero-field crossing argument (4.12)–(4.19), with HX Proposition 3.3 and §§3.2.1–3.3. Replace the critical circuit and one-arm estimates at the precise scales specified. The small Gaussian perturbation uses product likelihoods, including four replicas for the variance. Use [Feng](https://arxiv.org/pdf/2610.32860) §2.4 for thermal RSW.
+* In loops.md compare HX Lemma 2.2, Claim 3.4 and the ensuing contour bound. Apply the finite-layer and temperature statements of J only where indicated. This manuscript depends on those results and on their cited inputs. No machine checker applies.
+
+## Final audit
+
+Checked the scope against the source paper and the question, making the critical result prior work and restricting the new claims to the fixed plus square. Repeated the likelihood argument for zero, sign-changing and doubled amplitudes. Rechecked integrability near the diagonal and perimeter, the aggregate mass in the good-box bound, conditioning at an agreed boundary, field scaling and the order of the four scale limits. Rechecked the arm comparison even when several traversals belong to a single loop, the exchange in the observation posterior, the measurability for different temperatures and the transfer from planting to ordinary noise. A separate Codex agent also read the proofs and checked the two-point, replica and four-strand steps. The complete review found no outstanding error. It is an internal check of a mathematical proposal. It does not independently establish the full cited preprints.
